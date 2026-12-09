@@ -1,4 +1,4 @@
-### Hi, I'm Avishek 👋
+### Hi, I'm Abhishek 👋
 
 Self-taught **systems programmer** from Nepal. I like being close to the metal, writing C and assembly, understanding the machine one layer at a time.
 
